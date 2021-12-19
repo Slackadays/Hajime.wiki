@@ -11,3 +11,5 @@ To use the screen method:
 - Assemble the complete screen command. It should look like this: `screen -S SomeName java -jar [flags] yourserver.jar`. Replace `SomeName` with a name you'd like to refer to when accessing screen. Paste Aikar's Flags, if you are using them, into the area between `-jar` and `yourserver.jar`. Replace `yourserver.jar` with your preferred Minecraft server .jar file.
 
 - Make sure `method=` says `old` or the equivalent to make sure Hajime uses the command provided and not any other method.
+
+- To access your server terminal while running, use `screen -r SomeName`.
