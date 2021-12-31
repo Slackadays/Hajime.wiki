@@ -12,4 +12,6 @@ The next step is installation. Here are the basic steps:
 
 - Follow the instructions on the GitHub homepage or on https://hajime.sh to install for your platform.
 
-- Follow the instructions from Hajime.
+- Follow the instructions from Hajime. For verison 0.1.9, say "manual" if it asks a question with an option of that.
+
+- If you are not using a vanilla server, change "file" in the created server configuration file to your server jar of choice.
