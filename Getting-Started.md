@@ -6,6 +6,8 @@ Hajime is supposed to be super easy to install and use. Here's the current prere
 
 - Java (Hajime doesn't need this directly, but you will need it for the server software to work :)
 
+- (Optional) A terminal multiplexer like `screen` or `tmux` to help bootstrap Hajime.
+
 The next step is installation. Here are the basic steps:
 
 - If you're not using Windows, in a terminal, navigate to the directory where you want your server to be or where it already is. 
@@ -15,3 +17,5 @@ The next step is installation. Here are the basic steps:
 - Follow the instructions from Hajime. For verison 0.1.9, say "manual" if it asks a question with an option of that.
 
 - If you are not using a vanilla server, change "file" in the created server configuration file to your server jar of choice.
+
+- If you run Hajime manually, I recommend that you make a `screen` terminal just for it (no need to worry about other screens) by using `screen -S haj ./hajime`.
