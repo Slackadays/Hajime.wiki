@@ -1,0 +1,15 @@
+Hajime is supposed to be super easy to install and use. Here's the current prerequisites as of version 0.1.9:
+
+- A Linux, Windows, macOS, FreeBSD, or OpenBSD system. Certain features are missing on Windows, so Linux is the preferred option here.
+
+- A Minecraft Java Edition server jar file. Hajime will work with non-Java software as well, but this requires a little reconfiguration.
+
+- Java (Hajime doesn't need this directly, but you will need it for the server software to work :)
+
+The next step is installation. Here are the basic steps:
+
+- If you're not using Windows, in a terminal, navigate to the directory where you want your server to be or where it already is. 
+
+- Follow the instructions on the GitHub homepage or on https://hajime.sh to install for your platform.
+
+- Follow the instructions from Hajime.
