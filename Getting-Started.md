@@ -8,7 +8,7 @@ Hajime is supposed to be super easy to install and use. Here's the current prere
 
 - (Optional) A terminal multiplexer like `screen` or `tmux` to help bootstrap Hajime.
 
-The next step is installation. Here are the basic steps:
+The next steps are installation and setup. Here are the basic steps:
 
 - If you're not using Windows, in a terminal, navigate to the directory where you want your server to be or where it already is. 
 
