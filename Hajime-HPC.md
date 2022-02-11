@@ -1,6 +1,6 @@
 # Introducing Hajime HPC!
 
-Hajime HPC is a way to monitor your server's performance with performance counters. This way, you can make an intelligent choice on how to improve speeds and the user experience.
+Hajime HPC is a way to monitor your server's performance with performance counters. This way, you can make an intelligent choice on how to improve speeds and the user experience. For players, the statistics provided not only look cool but offer a bounty of transparency into true performance levels.
 
 Currently, this feature only works on Linux.
 
