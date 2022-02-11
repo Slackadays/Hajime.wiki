@@ -8,6 +8,8 @@ Hajime is a "startup script" for Minecraft Java servers that includes many featu
 
 - [Getting Started](Getting-Started)
 
+- [Hajime HPC](Hajime-HPC)
+
 - [Using Aikar's flags](Using-Aikar's-Flags)
 
 - [The Screen Method](The-Screen-Method)
